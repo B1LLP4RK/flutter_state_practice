@@ -71,10 +71,7 @@ class TitleSection extends StatelessWidget {
             ),
           ),
           /*3*/
-          // #docregion icon
-          Icon(Icons.star, color: Colors.red[500]),
-          // #enddocregion icon
-          const Text('41'),
+          FavoriteWidget(),
         ],
       ),
     );
